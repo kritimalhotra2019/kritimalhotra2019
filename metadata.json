@@ -1,0 +1,8 @@
+{
+  "name": "Agriscapes AlUla",
+  "description": "A comprehensive platform for cooperatives, featuring a marketplace for Moringa, Honey, Livestock, and Produce, integrated with AI-powered agricultural extension services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
